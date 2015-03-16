@@ -1,0 +1,1 @@
+See Wiki page on [giswiki.hsr.ch](http://giswiki.hsr.ch/QGIS_ArcGIS_REST_API_Connector_Plugin).
